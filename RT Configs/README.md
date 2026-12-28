@@ -3,16 +3,17 @@
 Configs no longer done due to being similar to default settings
 
 ```
-; If you want to keep RT High Reflections but use RT Medium/Low GI/Shadows, put these under ``[SystemSettings]`` in Engine.ini
+; Commands listed here placed under ``[SystemSettings]`` in Engine.ini
+
+; If you want to keep RT High Reflections but use RT Medium/Low GI/Shadows
 r.Lumen.Reflections.DownsampleFactor=1
 r.Lumen.Reflections.WaterDownsampleFactor=1
 r.Lumen.TranslucencyReflections.FrontLayer.Allow=1
 r.Lumen.TranslucencyReflections.FrontLayer.DownsampleFactor=1
-r.Water.SingleLayer.Reflection.DownsampleCheckerboard=0
+
 ; Helps performance if CPU bottlenecked when using RT
 r.RayTracing.Geometry.InstancedStaticMeshes.Culling=1
 ```
-
 ---
 
 To disable denoiser and default TAA for reflection to use with DLSS Preset L or M (see [Digital Foundry video](https://youtu.be/Lv8tJoiApd8?t=386) for reason and examples)
@@ -36,4 +37,4 @@ To use NVIDIA Ray Reconstruction (Demanding but you can try)
 
 ---
 
-RT problems for AMD fixed with driver version 26.2.2
+RT problems for AMD fixed with driver version 26.2.2 or newer

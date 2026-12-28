@@ -38,13 +38,7 @@ Switch to another Graphics Quality Preset then back to the same one, you can cus
 <a href="https://i.imgur.com/aCpObBl.png"><img src="https://i.imgur.com/aCpObBl.png" style="width: 550px; height: auto;"></a>
 </details>
 
-**EXPLANATIONS AND IMAGE COMPARISONS:** [https://alteria.dpdns.org/WuWa/command-info/](https://alteria.dpdns.org/WuWa/command-info/)
-
-**OLD COLOR SETTINGS:** [https://alteria.dpdns.org/WuWa/color-settings/](https://alteria.dpdns.org/WuWa/color-settings/)
-
-**DECRYPT LOG FILE:** [https://alteria.dpdns.org/WuWa/decrypt/](https://alteria.dpdns.org/WuWa/decrypt/)
-
-**COMMAND LIST** [https://alteria.dpdns.org/WuWa/command-list/](https://alteria.dpdns.org/WuWa/command-list/)
+**[EXPLANATIONS](https://alteria.dpdns.org/WuWa/command-info/)** | **[OLD COLOR SETTINGS](https://alteria.dpdns.org/WuWa/color-settings/)** | **[DECRYPT LOG](https://alteria.dpdns.org/WuWa/decrypt/)** | **[COMMAND LIST](https://alteria.dpdns.org/WuWa/command-list/)**
 
 ---
 
